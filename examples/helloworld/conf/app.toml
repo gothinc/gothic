@@ -1,0 +1,17 @@
+[application]
+name = "helloapp"
+server_header = "GothicServer"
+pid_file = "./pid"
+
+[log]
+root = "./logs"
+prefix = "helloapp-"
+suffix = ".log"
+json_format = true
+level = 1
+
+[server]
+http_port = 9920
+http_read_timeout = 2000
+http_write_timeout = 2000
+http_idle_timeout = 60000
