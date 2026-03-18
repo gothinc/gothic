@@ -6,7 +6,7 @@ import (
 	"github.com/gothinc/gothic"
 )
 
-//示例Controller
+// 示例Controller
 type DemoController struct {
 	gothic.Controller
 }
@@ -21,4 +21,8 @@ func (this *DemoController) GetMsgAction() {
 	data := DemoLogic.GetMsg()
 
 	this.JsonSucc(data)
+}
+
+func (this *DemoController) HelloWorldAction() {
+	this.OutputString("hello world")
 }
